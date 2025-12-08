@@ -11,7 +11,7 @@ public class Main {
         cons.bajaMedico("Julian", "Alvarez");
         cons.mostrarTodo();
 
-        cons.cambiarNavidadAnioNuevo();
+        cons.cambiarConsulta();
         cons.mostrarTodo();
     }
 }
